@@ -8,7 +8,7 @@ import java.util.List;
 public class BasicIteration {
 
 	public static void main(String[] args) {
-		ArrayList list = new ArrayList<>(List.of(12,12,45,64,134));
+		List list = new ArrayList<>(List.of(12,12,45,64,134));
 		
 		Iterator it = list.iterator();
 		while(it.hasNext()) {
