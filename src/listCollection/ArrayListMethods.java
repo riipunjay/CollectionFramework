@@ -57,7 +57,7 @@ public class ArrayListMethods {
 
 		List<Integer> l2 = List.copyOf(l);
 		System.out.println(l2);
-		l2.add(10);//This will result in the same Unsupported Operation Exception Error
+//		l2.add(10);//This will result in the same Unsupported Operation Exception Error
 		
 	}
 
