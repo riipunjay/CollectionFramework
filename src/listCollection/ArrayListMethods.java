@@ -9,6 +9,7 @@ public class ArrayListMethods {
 	public static void main(String[] args) {
 		List<Integer> list = new ArrayList<Integer>();
 
+		
 		// Adding some value in list
 		list.add(31);
 		list.add(12);
